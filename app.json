@@ -1,0 +1,41 @@
+{
+  "id": "a8785f38-8385-4929-a329-72434ac7bcd7",
+  "name": "Report Development",
+  "publisher": "SA.Global",
+  "version": "1.0.0.50",
+  "brief": "Report Development",
+  "description": "Report Development",
+  "privacyStatement": "https://www.saglobal.com/",
+  "EULA": "https://www.saglobal.com/",
+  "help": "https://www.saglobal.com/",
+  "url": "https://www.saglobal.com/",
+  "contextSensitiveHelpUrl": "https://www.saglobal.com/",
+  "logo": "./logo/logo.jpg",
+  "dependencies": [
+    {
+      "id": "47156578-32bd-4d4e-b709-b09d5718607d",
+      "name": "Source Currency Update",
+      "publisher": "SA.Global",
+      "version": "1.0.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "26.0.0.0",
+  "suppressWarnings": ["AL0606","AL0604"],
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 99999
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "15.0",
+  "features": [
+    "NoImplicitWith","TranslationFile"
+  ]
+}
